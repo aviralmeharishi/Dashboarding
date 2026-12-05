@@ -1,55 +1,27 @@
-# 📊✨ Data, Dashboards & Decisions 🚀  
+# Dashboarding
 
-> **Turning raw data into visually stunning & insightful dashboards!**  
+Power BI dashboards built on real-looking business and public datasets. Each folder holds the report (`.pbix`), the data and a README with the findings.
 
-Welcome to **Dashboarding**, a collection of interactive and dynamic dashboards designed using **Power BI** and occasionally **Tableau**. This repository is a showcase of my expertise in **data visualization, business intelligence, and storytelling with data**.  
+## Dashboards
 
----
+| | Dashboard | Data | What it answers |
+|---|---|---|---|
+| <a href="./Chocolate%20Sales"><img src="./Chocolate%20Sales/dashboard-preview.png" width="260"></a> | **[Chocolate Sales](./Chocolate%20Sales)** | 1,094 transactions, 6 countries | Which countries, products and salespeople drive $6.18M of sales? |
+| <a href="./MohKart%20Sales%20Dashboarding"><img src="./MohKart%20Sales%20Dashboarding/dashboard-preview.png" width="260"></a> | **[MohKart Sales](./MohKart%20Sales%20Dashboarding)** | 100,000 online orders, 49 cities | What sells, where and on which device? |
+| <a href="./HR%20Analytics"><img src="./HR%20Analytics/dashboard-preview.png" width="260"></a> | **[HR Analytics](./HR%20Analytics)** | 1,470 employees | Who leaves, and what do they have in common? |
+| <a href="./Continental%20Covid%20Dashboarding"><img src="https://github.com/user-attachments/assets/4bd42f08-1b4c-4246-92ff-79c9d17f699b" width="260"></a> | **[Continental COVID](./Continental%20Covid%20Dashboarding)** | Our World in Data, daily by country | How did waves, deaths and demographics compare across continents? |
+| <a href="./Sachin%20Tendulkar%20Centuries%20Analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="./Sachin%20Tendulkar%20Centuries%20Analysis/centuries_overview_dark.png"><img src="./Sachin%20Tendulkar%20Centuries%20Analysis/centuries_overview.png" width="260"></picture></a> | **[Sachin Tendulkar Centuries](./Sachin%20Tendulkar%20Centuries%20Analysis)** | 100 international centuries | Against whom, where and in which format did he score? |
 
-## 🌟 **What’s Inside?**  
-🔹 **Industry-Specific Dashboards** 🏢📊  
-&nbsp;&nbsp;🔸 Retail & Sales Analytics 🛒  
-&nbsp;&nbsp;🔸 HR & Workforce Insights 👥  
-&nbsp;&nbsp;🔸 Finance & Revenue Tracking 💰  
-&nbsp;&nbsp;🔸 Marketing & Campaign Performance 📈  
-&nbsp;&nbsp;🔸 Healthcare & Risk Analysis 🏥  
+## How to open a report
 
-🔹 **Powerful Data Storytelling** 🎭  
-&nbsp;&nbsp;✨ Interactive visuals & dynamic filtering  
-&nbsp;&nbsp;✨ KPI tracking for actionable insights  
-&nbsp;&nbsp;✨ User-friendly & aesthetically pleasing designs  
+1. Install [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free, Windows).
+2. Download the `.pbix` file from the folder you want and open it.
+3. If Power BI asks for the data path, point it at the CSV in the same folder.
 
-🔹 **Featured Projects 🚀**  
-🍫 **Chocolate Sales Analytics** *(Power BI)*  
-🏨 **Hotel Booking Insights** *(Power BI)*  
-📊 **HR Attrition Trends** *(Power BI)*  
-💳 **Finance KPI Dashboard** *(Tableau)*  
-_(More dashboards coming soon!)_  
+## Skills shown
 
----
+Data modelling, DAX measures, KPI cards, slicers, maps and drill-down charts, plus checking the dashboard numbers against the raw data with Python.
 
-## 🛠️ **Tools & Technologies Used**  
-⚡ **Power BI** – DAX, Power Query, Drill-through Reports  
-📊 **Tableau** – Interactive Visuals, Data Blending  
-📌 **SQL & Excel** – Data Cleaning, Transformations  
+## Contact
 
----
-
-## 🎯 **Why This Repository?**  
-✅ **Real-world business intelligence use cases**  
-✅ **Clean, aesthetic, and actionable dashboards**  
-✅ **Optimized for performance & usability**  
-✅ **Designed for decision-making & strategic insights**  
-
-> 🚀 **I transform numbers into narratives, patterns into predictions, and dashboards into decisions!**  
-
----
-
-## 🤝 **Let’s Connect!**  
-💌 **Email:** [aviralmeharishi@gmail.com](mailto:aviralmeharishi@gmail.com)  
-🔗 **LinkedIn:** [Aviral Meharishi](https://www.linkedin.com/in/aviralmeharishi)  
-📂 **Portfolio:** [GitHub Profile](https://github.com/aviralmeharishi)  
-
----
-
-### ⭐ **If you find my dashboards insightful, don't forget to star this repository!**  
+[aviralmeharishi@gmail.com](mailto:aviralmeharishi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aviralmeharishi) · [GitHub](https://github.com/aviralmeharishi)
