@@ -1,60 +1,52 @@
-# 📊 HR Analytics Dashboard
+# HR Analytics Dashboard
 
-## 🚀 Overview
-Developed an interactive **HR Analytics Dashboard** to analyze employee attrition trends, leveraging key metrics such as:
-- 📉 **Attrition Rate**
-- 💰 **Salary Distribution**
-- 👨‍💼 **Job Roles**
-- 🎓 **Education Background**
+A Power BI dashboard on employee attrition: who leaves, from which role, at which salary and after how many years.
 
-The dashboard provides actionable insights to help HR professionals understand key factors contributing to employee attrition and make data-driven decisions to improve retention strategies.
+![HR Analytics dashboard](./dashboard-preview.png)
 
----
+The screenshot has the **Sales** department selected. The slicer at the top switches between Human Resources, Research & Development and Sales.
 
-## 🎯 Key Features
-✅ **Employee Attrition Analysis:** Identify trends and patterns in attrition rates across different departments and job roles.
-✅ **Salary Insights:** Explore salary distributions to assess compensation competitiveness.
-✅ **Job Role Breakdown:** Analyze attrition based on specific job roles to pinpoint high-risk areas.
-✅ **Education Background Analysis:** Evaluate how educational qualifications impact attrition trends.
-✅ **Data Visualization:** Interactive charts and graphs for better interpretation of insights.
+## Sales department (as in the screenshot)
 
----
+| Metric | Value |
+|---|---|
+| Employees | 446 |
+| Left the company | 92 |
+| Attrition rate | 20.63% |
+| Average age | 37 |
+| Average monthly salary | 7.0K |
+| Average years at company | 7.28 |
 
-## 🔍 Key Findings
-- 📉 **High Attrition Rate in Sales Roles:** Employees in sales-related positions showed the highest attrition rates.
-- ⏳ **Shorter Working Years Impact Attrition:** Employees with fewer years at the company tend to leave more frequently.
-- 💲 **Low Salaries Contribute to Attrition:** A strong correlation between low salaries and higher attrition was observed.
+Of the 92 who left, 57 were Sales Executives, 33 Sales Representatives and 2 Managers. Salary matters: 43 of them earned up to 5K a month and only 2 earned above 15K.
 
-These insights help HR teams develop strategies to enhance employee satisfaction and retention.
+## Whole company (from the CSV, 1,470 employees)
 
----
+- **Attrition rate:** 16.1% overall. Sales (20.6%) and Human Resources (19.0%) are above Research & Development (13.8%).
+- **Roles:** Sales Representatives leave the most, at about 40%. Managers and Research Directors leave the least.
+- **Overtime:** 30.5% of employees working overtime left, against 10.4% of the rest.
+- **Salary:** those who left earned about 4.8K a month on average, those who stayed about 6.8K. In the up-to-5K slab 21.8% left, in the 15K+ slab 3.8%.
+- **Tenure:** leavers had spent about 5.1 years at the company, stayers 7.4.
 
-## 🛠️ Technologies Used
-- 🐍 **Python**
-- 📊 **Pandas, NumPy** (Data Analysis)
-- 📉 **Matplotlib, Seaborn, Plotly** (Data Visualization)
-- 🏗 **Dash/Streamlit** (Interactive Dashboard Development)
-- 💾 **SQL/CSV** (Data Storage)
+## Data note
 
----
+The raw CSV has 1,480 rows but 10 employee IDs appear twice. The figures above count each employee once.
 
-## 📌 Future Enhancements
-- 🔹 Add predictive modeling for attrition probability.
-- 🔹 Integrate more HR-related metrics.
-- 🔹 Enhance UI/UX for a better user experience.
+## Files
 
----
+| File | What it is |
+|---|---|
+| `HR Analytics Dashboarding.pbix` | The Power BI report |
+| `HR_Analytics.csv` | Source data |
+| `Data Description.md` | Column details |
+| `dashboard-preview.png` | Screenshot of the report |
 
-## 🤝 Contributing
-Contributions are welcome! Feel free to open issues or submit pull requests.
+Open the `.pbix` file in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free, Windows).
 
----
+## Built with
 
-## 📜 License
-This project is licensed under the MIT License.
+Power BI: data model, DAX measures and visuals.
 
----
+## Ideas for next
 
-## 📬 Contact
-📧 **Your Name** - Aviral Meharishi
-🌐 **GMail** -  [E-Mail](aviralmeharishi@gmail.com) 
+- Predict attrition with a classification model.
+- Add a satisfaction and work-life-balance page.
