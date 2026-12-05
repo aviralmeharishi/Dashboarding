@@ -1,89 +1,49 @@
-# 📊 MohKart Sales Dashboarding 🚀
+# MohKart Sales Dashboard
 
-![MohKart Dashboard Preview](./Dashboard%20Preview.png)
+A Power BI dashboard on 100,000 online electronics orders across 49 Indian cities, from January 2020 to April 2024.
 
-Welcome to the official Power BI dashboard for **MohKart** — your one-stop destination for tracking and visualizing the performance of sales across India.
+![MohKart dashboard](./dashboard-preview.png)
 
-> 🔥 This dashboard blends cutting-edge visuals with deep business insights, designed for CXOs, analysts, and business users to instantly understand customer behavior, product performance, and revenue trends.
+## At a glance
 
----
+| Metric | Value |
+|---|---|
+| Customers | 63.29K |
+| Revenue | 6.88 billion (shown as 7bn on the card) |
+| Cities | 49 |
+| Products | 49 |
+| Average browsing time | 10.01 minutes |
 
-## ✨ Key Highlights
+Revenue is Price x Quantity of each order.
 
-| Metric                | Value       |
-|-----------------------|-------------|
-| 👥 Total Customers    | `63.29K`    |
-| 💰 Total Revenue      | `7 Billion` |
-| 🏙️ Total Cities       | `49`        |
-| ⏱ Avg Browsing Time   | `10.01 mins`|
-| 📦 Products Tracked   | `49`        |
+## What the dashboard shows
 
----
+**Products.** Television brings the most revenue (1.23bn), then Laptop (0.97bn) and Smartphone (0.47bn). Gaming Console and Drone complete the top five.
 
-## 📈 Dashboard Visuals & Insights
+**Quantity.** By units sold the order changes: Wireless Earbuds (11.9K), E-book Reader, Smartwatch, SD Card and Earbuds. High-value items win on revenue, small accessories win on volume.
 
-### 🔹 Product-Wise Revenue
-- Top performer: **Television**, followed by **Laptop** and **Smartphones**.
-- Long tail of tech products contributing consistently.
+**Months.** January (678M) and March (670M) are the strongest months, and the second half of the year is flatter, at 520M to 570M per month.
 
-### 🔹 Month-Wise Revenue Trends
-- Peak months: **February**, **April**
-- Consistent revenue across the year with minor dips in **June** and **July**.
+**Day of month.** Adding up the same day across all years, revenue sits between roughly 130M and 250M, with the last days of a month dropping because fewer months have them.
 
-### 🔹 Day-Wise Revenue
-- Spikes around mid-month and month-end, likely due to marketing pushes and payday surges.
-- Revenue ranges from **130M to 250M/day**.
+**Cities.** Revenue is spread out. The top city, Surat, brings 156M, and the next four (Lucknow, Gwalior, Dhanbad, Mysore) are within 6M of each other, so no single city dominates.
 
-### 🔹 City-Wise Revenue
-- Revenue concentration is clearly visible in **metro cities** (Delhi, Mumbai, etc.)
-- Top customer ID: `13156` contributing ~3M revenue.
+**Devices.** Orders are split almost equally: Desktop 33.66%, Tablet 33.23%, Mobile 33.10% of revenue. There is no clear mobile-first or desktop-first pattern.
 
-### 🔹 Product-Wise Quantity
-- Most ordered: **Wireless Earbuds**, **Smartwatch**, and **E-book Readers**.
-- Massive traction in portable and personal electronics.
+**Customers.** The biggest single customer (ID 13156) spent about 3M.
 
-### 🔹 Device-Based Orders
-- Mobile leads (33.66%), followed closely by Desktop and Tablet.
-- Indicates a **mobile-first customer base**.
+## Files
 
----
+| File | What it is |
+|---|---|
+| `dashboard.pbix` | The Power BI report |
+| `Data Set.csv` | Source data (100,000 rows) |
+| `Data Description.md` | Column details |
+| `Disclaimer.md` | Notes about the assignment this was built for |
+| `dashboard-preview.png` | Screenshot of the report |
 
-## 🎯 Business Value
+Open the `.pbix` file in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free, Windows).
 
-This dashboard empowers MohKart to:
-- Optimize inventory based on **high-quantity products**.
-- Launch city-specific campaigns based on **revenue geography**.
-- Improve UI/UX for mobile users to boost conversions.
-- Schedule offers during **low-performing months/days**.
+## Built with
 
----
-
-## 🧠 Tech Stack
-
-- 📊 Power BI (PBIX)
-- 🗺 TomTom & OpenStreetMap for mapping
-- 🔎 Dynamic filters (Year slider: 2020–2024)
-- 🧮 DAX & M-query for backend calculations
-
----
-
-## 📌 How to Use
-
-1. Open `dashboard.pbix` in Power BI Desktop.
-2. Filter by **Year** using the top slider.
-3. Hover over graphs for tooltips and deeper insights.
-4. Slice by city, product, or device for custom analysis.
-
----
-
-## ❤️ Let's Connect
-
-If you liked this dashboard or want to collaborate on similar data projects:
-
-📧 Email: [aviralmeharishi@gmail.com]  
-
-
----
-
-> "Turn numbers into narratives — with MohKart's Power BI magic!" 🎯
-
+Power BI: data model, DAX measures, map and charts.
