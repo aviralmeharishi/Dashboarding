@@ -1,59 +1,44 @@
-# 🍫 Chocolate Sales Analytics Dashboard 📊
+# Chocolate Sales Analytics
 
-## 🚀 Overview
-This **Chocolate Sales Analytics Dashboard** provides key insights into chocolate sales across different countries, products, and time periods. The dashboard helps in understanding sales trends, top-performing products, and the contribution of top salespersons.
+A Power BI dashboard on chocolate sales across six countries, 22 products and a team of salespeople.
 
-## 📌 Key Insights
-- **Total Products Sold:** 1,094  
-- **Unique Products:** 22  
-- **Total Sales:** $6.18M  
-- **Average Sales per Transaction:** $5.65K  
-- **Boxes Shipped:** 177K  
+![Chocolate Sales dashboard](./dashboard-preview.png)
 
-### 🌍 Countrywise Sales Distribution
-- **Top Contributors:**  
-  - 🇦🇺 **Australia:** 18%  
-  - 🇬🇧 **UK:** 17%  
-  - 🇮🇳 **India:** 17%  
-  - 🇺🇸 **USA:** 17%  
-  - 🇨🇦 **Canada:** 16%  
-  - 🇳🇿 **New Zealand:** 15%  
+## At a glance
 
-### 🍫 Product-wise Sales
-Top-selling chocolate products include:
-- **Smooth Silky Salty**
-- **50% Dark Bites**
-- **White Chocolate**
-- **Peanut Butter Cubes**
-- **Eclairs**
-- **99% Dark & Pure**
+| Metric | Value |
+|---|---|
+| Transactions | 1,094 |
+| Unique products | 22 |
+| Total sales | $6.18M |
+| Average sale | $5.65K |
+| Boxes shipped | 177K |
 
-### 📅 Sales Trends
-- **Quarterly Sales:** Growth observed in **Q3**, while **Q1** had a decline.
-- **Monthly Sales:** Highest sales recorded in **February and July**.
-- **Date-wise Sales:** Shows fluctuations with periodic peaks.
+Period covered: January to August 2022.
 
-### 🏆 Top Salespersons
-- **Ches Bonnell**
-- **Oby Sorrel**
-- **Madeline Up...**
-- **Brien Boise**
-- **Kelci Walkden**
-- **Van Tuxwell**
+## What the dashboard shows
 
-## 🛠️ Technologies Used
-- **Power BI** for data visualization and analytics.
-- **Data Processing**: Aggregations and trend analysis.
-- **Business Intelligence (BI)** insights generation.
+**Sales by country.** Sales are spread almost evenly: Australia 18.4%, UK 17.0%, India 16.9%, USA 16.7%, Canada 15.6%, New Zealand 15.4%. No single market dominates.
 
-## 📈 How to Use the Dashboard?
-1. Explore countrywise and productwise sales trends.
-2. Identify top-performing products and salespersons.
-3. Analyze sales trends across different time periods.
+**Sales by product.** Smooth Sliky Salty leads at about $350K, followed by 50% Dark Bites, White Choc, Peanut Butter Cubes, Eclairs and 99% Dark & Pure. The top six products are within about $50K of each other.
 
-## 🎯 Conclusion
-This dashboard provides a comprehensive analysis of chocolate sales, helping businesses understand their market trends, sales distribution, and key revenue drivers.
+**Monthly trend.** January is the strongest month ($0.90M), June and July follow, and April is the weakest ($0.67M).
 
----
+**Quarterly view.** Q1 brought $2.34M and Q2 $2.29M. Q3 shows only $1.55M because the data stops at the end of August, so it holds two months, not three.
 
-📩 **For inquiries, feel free to reach out at:** [aviralmeharishi@gmail.com](mailto:aviralmeharishi@gmail.com)
+**Top salespeople.** Ches Bonnell, Oby Sorrel, Madelene Upcott, Brien Boise, Kelci Walkden and Van Tuxwell. The gap between first and sixth is only about $18K.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `Chocolate Sales Analysis.pbix` | The Power BI report |
+| `Chocolate Sales.csv` | Source data |
+| `Data Description.md` | Column details |
+| `dashboard-preview.png` | Screenshot of the report |
+
+Open the `.pbix` file in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free, Windows).
+
+## Built with
+
+Power BI: data model, DAX measures and visuals.
