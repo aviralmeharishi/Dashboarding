@@ -1,90 +1,42 @@
-# 🌍 Continental COVID Dashboard
-(![Screenshot 2025-04-25 005854](https://github.com/user-attachments/assets/4bd42f08-1b4c-4246-92ff-79c9d17f699b)
-)
+# Continental COVID Dashboard
 
-## 🧠 Overview
+A Power BI dashboard that compares COVID-19 across continents and countries, using the Our World in Data dataset.
 
-The **Continental COVID Dashboard** provides a powerful, interactive visualization of COVID-19 trends across continents, offering insights into the pandemic's spread, impact, and key demographic indicators. With a clean and visually engaging design, this dashboard helps stakeholders, analysts, and policy-makers explore patterns and trends in real-time.
+![Continental COVID dashboard](https://github.com/user-attachments/assets/4bd42f08-1b4c-4246-92ff-79c9d17f699b)
 
----
+## What the dashboard shows
 
-## 🔍 Key Highlights
+- **Cases by month and year:** the surges of each wave at a glance.
+- **Daily trend:** a day-level line chart to spot sudden spikes.
+- **Cases by location:** countries compared with horizontal bars (China, India and South Korea among them).
+- **Map view:** case numbers on a world map for geographic comparison.
+- **Socio-economic cards:** average population density (760.7), GDP per capita ($23.4K), life expectancy (74.4 years) and age (30.4 years).
+- **Continent slicer:** every card and chart updates for the selected continent.
 
-- 📅 **Covid Cases by Month & Year**  
-  Easily identify monthly and yearly spikes in cases, including critical peaks during the global outbreak.
+## Dataset
 
-- 📈 **Covid Trend by Day**  
-  Observe the daily trends with high-resolution line charts to monitor volatility and sudden spikes.
+- **Source:** [Our World in Data, COVID-19](https://ourworldindata.org/coronavirus)
+- **Granularity:** daily data per country, a snapshot downloaded once (it does not refresh by itself)
+- **Columns used:** location, date, total and new cases, total and new deaths, population, population density, median age, GDP per capita, life expectancy and continent. See `Data Description.md`.
 
-- 🌍 **Covid Cases by Location**  
-  Compare top affected countries like China, India, and South Korea using horizontal bar charts.
+The CSV is not stored here because the Power BI file is already about 18 MB. Download it from the link above if you want to rebuild the report.
 
-- 📊 **Aggregated Metrics**
-  - Total Number of Cases: `252.2M`
-  - Total Cases per Million: `6.3B`
-  - Total Deaths: `1.8B`
-  - Total Deaths per Million: `35.1M`
-  - Total New Cases: `301.6M`
+## Questions it helps answer
 
-- 🧭 **Map View**
-  Interactive map visualizing global case trends, enabling geographical correlation analysis.
+- Which months and years saw the biggest surges?
+- How did the continents compare?
+- Do GDP, age and population density relate to COVID impact?
+- Which countries added the most new cases?
 
-- 🧬 **Socio-Economic Insights**
-  - Average Population Density: `760.7`
-  - Avg GDP per Capita: `$23.4K`
-  - Avg Life Expectancy: `74.4 years`
-  - Average Age: `30.4 years`
+## Files
 
----
+| File | What it is |
+|---|---|
+| `Continental COVID Dashboarding Project.pbix` | The Power BI report |
+| `Data Description.md` | Column details |
 
-## 🛠️ Tools Used
+Open the `.pbix` file in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free, Windows).
 
-- **Power BI** – Data modeling, interactive visualizations, and DAX.
-- **Pandas & Python (Optional Preprocessing)** – For data wrangling and cleaning.
-- **Our World in Data (OWID)** – Source of the COVID-19 dataset.
+## Built with
 
----
-
-## 📦 Dataset
-
-- **Source**: [Our World in Data - COVID-19](https://ourworldindata.org/coronavirus)
-- **Rows**: 10+ Million (updated daily)
-- **Granularity**: Daily data per country
-
----
-
-## 🧠 Insights & Use Cases
-
-- Which months and years saw the most intense case surges?
-- How have different continents handled the pandemic?
-- What is the relationship between GDP, age, and population density vs. COVID impact?
-- Which countries contributed most to total new cases?
-
----
-
-## 📌 Filters
-
-- **Continent Selector** – Focus analysis on a specific continent (e.g., Asia, Europe, Africa).
-- Dynamic cards and graphs adjust in real time.
-
----
-
-## 🚀 Future Enhancements
-
-- 📉 Vaccination Trends
-- 🧪 Testing Coverage
-- 📍 Country-specific deep-dives
-- 📈 Forecasting using ML models
-
----
-
-## 🙌 Credits
-
-Built with ❤️ using data from **Our World in Data** and visualized via **Power BI**.  
-Created by **[Aviral Meharishi](https://github.com/aviralmeharishi)**
-
----
-
-> *"Turning numbers into knowledge to fight the pandemic, one chart at a time."*
-
-
+Power BI: data model, DAX measures, map and charts.
