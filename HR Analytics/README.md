@@ -29,7 +29,7 @@ Of the 92 who left, 57 were Sales Executives, 33 Sales Representatives and 2 Man
 
 ## Data note
 
-The raw CSV has 1,480 rows but 10 employee IDs appear twice. The figures above count each employee once.
+The original CSV had 1,480 rows with 10 employee IDs listed twice: 7 exact copies, and 3 that differed only in years with current manager. The first row of each was kept, so the CSV now has 1,470 employees, one row each. Refresh the `.pbix` (Home → Refresh) to see the dashboard on the cleaned file.
 
 ## Files
 
