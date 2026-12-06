@@ -32,9 +32,10 @@ The charts below are drawn from the same CSV, to show what the data says.
 | `Sachin Centuries.pbix` | The Power BI report |
 | `Sachin_Tendulkar_Centuries.csv` | Source data (100 rows, 14 columns) |
 | `Data Description.md` | Column details |
+| `make_charts.py` | Draws the charts above from the CSV |
 
 Open the `.pbix` file in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free, Windows).
 
 ## Built with
 
-Power BI for the report; Python (pandas, matplotlib) for the charts above.
+Power BI for the report; Python (pandas, matplotlib) for the charts above. Redraw them with `python make_charts.py`.
